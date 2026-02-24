@@ -1,4 +1,4 @@
-package com.secondapp
+package com.wordsnap.mybitlabs
 
 import android.app.Application
 import com.facebook.react.PackageList
